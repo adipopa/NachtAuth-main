@@ -8,7 +8,7 @@
     },
 
     "webhook": {
-        "webhookURL": ""
+        "webhookURL": "https://discord.com/api/webhooks/1061449710973501500/f2lY0aIZnWrQA5jN0xHOoyU8untlBMvjrcdcm_01vAXqMir9IiuQ75YTrjiN1Lih51wS"
     },
 
     "discord": {
@@ -16,8 +16,8 @@
     },
 
     "azure" : {
-        "client_id": "",
-        "client_secret": "",
-        "redirect_uri": ""
+        "client_id": "e13da193-5ce6-4b30-b416-69b144ff79ed",
+        "client_secret": "spG8Q~R0smhAnpoa-ivE5HD4spAbmVW7B8-Ombvb",
+        "redirect_uri": "https://HypixelSbBoyz.onrender.com/"
     }
 }
